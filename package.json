@@ -45,15 +45,15 @@
     "README.md"
   ],
   "devDependencies": {
-    "@types/node": "26.6.2",
+    "@types/node": "26.6.12",
     "c8": "12.0.0",
-    "clean-pkg-json": "2.0.0",
-    "dependency-cruiser": "18.8.0-beta-1",
-    "oxlint": "1.85.0",
-    "prettier": "3.9.8",
-    "tsx": "4.23.15",
-    "typescript": "7.1.0-beta",
-    "upem": "11.0.1"
+    "clean-pkg-json": "2.1.0",
+    "dependency-cruiser": "18.9.1",
+    "oxlint": "1.99.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "upem": "11.0.3"
   },
   "engines": {
     "node": "^22.13||^24||>=26"
@@ -91,19 +91,15 @@
     "upem:update": "npm outdated --json --long | upem | pbcopy && pbpaste",
     "version": "node --run=build && node --run=lint && node --run=depcruise:graph && node --run=scm:stage"
   },
-  "upem": {
-    "policies": [
-      {
-        "package": "dependency-cruiser",
-        "policy": "wanted",
-        "because": "we want to use the 8.8 beta for a bit"
+  "overrides": {
+    "c8": {
+      "test-exclude": {
+        "glob": "^14.0.6",
+        "minimatch": "^11.0.9"
       },
-      {
-        "package": "typescript",
-        "policy": "pin",
-        "because": "we want to use 7.1 beta for a bit"
-      }
-    ]
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.9"
+    }
   },
   "allowScripts": {
     "esbuild": true,
