@@ -45,12 +45,12 @@
     "README.md"
   ],
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "c8": "12.0.0",
     "clean-pkg-json": "2.1.0",
     "dependency-cruiser": "18.9.0",
-    "oxlint": "1.95.0",
-    "prettier": "3.10.1",
+    "oxlint": "1.96.0",
+    "prettier": "3.10.2",
     "tsx": "4.23.15",
     "typescript": "7.1.0-beta",
     "upem": "11.0.3"
